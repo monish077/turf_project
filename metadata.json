@@ -1,0 +1,8 @@
+{
+  "name": "SS Sports Arena",
+  "description": "Reserve the Alphonzo Soccer Turf and Wankhede Cricket Pitch Box. Premium full-stack online scheduling platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom styles for immersive dashboard */
+@layer utilities {
+  .glow-lime {
+    box-shadow: 0 0 20px rgba(132, 204, 22, 0.2);
+  }
+  .glow-emerald {
+    box-shadow: 0 0 25px rgba(16, 185, 129, 0.2);
+  }
+  .glow-amber {
+    box-shadow: 0 0 25px rgba(245, 158, 11, 0.2);
+  }
+  .glow-text {
+    text-shadow: 0 0 10px rgba(132, 204, 22, 0.4);
+  }
+}
+
+/* Slim elegant custom scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
